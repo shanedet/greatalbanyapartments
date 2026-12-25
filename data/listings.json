@@ -1,0 +1,138 @@
+{
+  "_note": "REAL DATA (replaced samples 2026-12-25). Vacancies verified on apartments.com 2026-12-25. Buildings owned by Richard & Anthony DeThomasis - rents/units unknown where omitted (rent_from, rent_to, units, pets, beds_min, beds_max are all optional). SC and FL properties pending addresses from Shane. Photos: drop image files into site/img/<slug>/ - exterior.* (or first file) becomes the card photo, all files appear in the property page gallery.",
+  "properties": [
+    {
+      "slug": "50-hudson-ave",
+      "name": "50 Hudson Ave",
+      "address": "50 Hudson Ave",
+      "city": "Delmar",
+      "state": "NY",
+      "zip": "12054",
+      "region": "capital-region",
+      "neighborhood": "Delmar",
+      "beds_min": 3,
+      "beds_max": 3,
+      "rent_from": 1650,
+      "rent_to": 1650,
+      "status": "now-leasing",
+      "available": "Available now",
+      "pets": true,
+      "amenities": [
+        "Pets allowed",
+        "Patio",
+        "Hardwood floors",
+        "Basement",
+        "Smoke free",
+        "Double vanities"
+      ],
+      "description": "A 1,750 square foot three-bedroom, two-and-a-half-bath townhome in walkable Delmar - Bethlehem's schools, eateries and the rail trail are all close. Hardwood floors, a private patio, and a full basement for storage. Twelve-month lease at $1,650 a month, pets welcome."
+    },
+    {
+      "slug": "189-s-pine-ave",
+      "name": "189 S Pine Ave",
+      "address": "189 S Pine Ave, Unit 1",
+      "city": "Albany",
+      "state": "NY",
+      "zip": "12208",
+      "region": "capital-region",
+      "neighborhood": "Pine Hills",
+      "beds_min": 4,
+      "beds_max": 4,
+      "rent_from": 2000,
+      "rent_to": 2000,
+      "status": "now-leasing",
+      "available": "Available now",
+      "pets": true,
+      "amenities": [
+        "Pets allowed",
+        "Hardwood floors",
+        "Basement",
+        "Smoke free",
+        "First-floor unit"
+      ],
+      "description": "A big four-bedroom on Pine Hills' quiet stretch between Washington Park and the hospitals - rare space for the money at $2,000 a month. Hardwood throughout, a full basement, and pets welcome. Twelve-month lease."
+    },
+    {
+      "slug": "184-washington-ave",
+      "name": "184 Washington Ave",
+      "address": "184 Washington Ave",
+      "city": "Albany",
+      "state": "NY",
+      "zip": "12203",
+      "region": "capital-region",
+      "neighborhood": "Center Square",
+      "beds_min": 1,
+      "beds_max": 1,
+      "status": "waitlist",
+      "available": "No current vacancy - join the waitlist",
+      "pets": true,
+      "amenities": [
+        "Center Square location",
+        "Walk to Washington Park",
+        "Walk to Lark Street"
+      ],
+      "description": "One-bedroom apartments in the heart of Center Square - the neighborhood people move to Albany for. Washington Park out the front, Lark Street's restaurants and bars out the back. Units here turn over rarely; the waitlist hears first."
+    },
+    {
+      "slug": "madison-ave-buildings",
+      "name": "686-690 Madison Ave",
+      "address": "686-690 Madison Ave",
+      "city": "Albany",
+      "state": "NY",
+      "zip": "12208",
+      "region": "capital-region",
+      "neighborhood": "Washington Park",
+      "beds_min": 1,
+      "beds_max": 2,
+      "status": "waitlist",
+      "available": "No current vacancy - join the waitlist",
+      "pets": true,
+      "amenities": [
+        "Across from Washington Park",
+        "One and two bedrooms",
+        "Parkside living"
+      ],
+      "description": "Three brownstone buildings directly across from Washington Park - one- and two-bedroom apartments with the city's best backyard across the street. When these open, they go fast; the waitlist hears first."
+    },
+    {
+      "slug": "state-st-buildings",
+      "name": "109-113 State St",
+      "address": "109-113 State St",
+      "city": "Albany",
+      "state": "NY",
+      "zip": "12207",
+      "region": "capital-region",
+      "neighborhood": "Downtown Albany",
+      "status": "waitlist",
+      "available": "No current vacancy - join the waitlist",
+      "pets": true,
+      "amenities": [
+        "Downtown location",
+        "Steps to the Capitol",
+        "Walk to Pearl Street"
+      ],
+      "description": "Three buildings in the heart of downtown Albany - the Capitol, Pearl Street, and the Hudson riverfront are all a short walk. A mix of unit sizes; tell us what you need and we'll call when something opens."
+    },
+    {
+      "slug": "broadway-buildings",
+      "name": "380-382 Broadway",
+      "address": "380-382 Broadway",
+      "city": "Albany",
+      "state": "NY",
+      "zip": "12207",
+      "region": "capital-region",
+      "neighborhood": "Downtown Albany",
+      "beds_min": 0,
+      "beds_max": 1,
+      "status": "waitlist",
+      "available": "No current vacancy - join the waitlist",
+      "pets": true,
+      "amenities": [
+        "Studios and one bedrooms",
+        "Opposite the SUNY administration building",
+        "Downtown location"
+      ],
+      "description": "Studios and one-bedrooms opposite the SUNY administration building on downtown Broadway. Small, honest apartments for people who want to be in the middle of everything without paying Pearl Street prices."
+    }
+  ]
+}

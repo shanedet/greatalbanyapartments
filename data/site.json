@@ -1,0 +1,25 @@
+{
+  "_note": "Site-level config. Replace TBD values with the real parent company name, phone, and email before launch.",
+  "site_name": "Great Albany Apartments",
+  "parent_company": "DeThomasis Companies",
+  "tagline": "Apartments that feel like home, from a landlord who picks up the phone.",
+  "phone": "(518) 464-9441",
+  "phone_href": "tel:+15184649441",
+  "email": "rich@greatalbanyapartments.com",
+  "office_address": "1 Rapp Road, Albany, NY 12203",
+  "office_hours": "Monday-Friday, 8:30 AM - 4:30 PM",
+  "instagram_url": "https://www.instagram.com/dethomasiscompanies/",
+  "og_image_default": "/img/50-hudson-ave/exterior.png",
+  "_analytics_note": "Paste an analytics snippet (e.g. Plausible or GA4 script tag) here at launch - it is injected into every page head automatically.",
+  "analytics": "",
+  "apply_url": "https://dethomasisproperties.managebuilding.com/Resident/rental-application/new/apply",
+  "resident_portal_url": "https://dethomasisproperties.managebuilding.com/Resident/public/home",
+  "_review_note": "Paste the GBP review link here once the Google Business Profile exists - the footer 'Leave us a review' link appears automatically.",
+  "review_url": "",
+  "domain": "https://greatalbanyapartments.com",
+  "meta_description": "Apartments for rent in Albany and the Capital Region from Great Albany Apartments - locally owned, well kept, and honestly priced. See availability and apply today.",
+  "_regions_note": "SC/FL removed 2026-12-25 per Shane - Albany-area focus only.",
+  "regions": {
+    "capital-region": "Capital Region"
+  }
+}
